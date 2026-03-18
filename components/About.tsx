@@ -20,7 +20,7 @@ export default function About() {
     <section
       ref={ref}
       id="about"
-      className="mx-auto flex max-w-6xl flex-col gap-12 px-6 py-24 lg:flex-row lg:items-center"
+      className="mx-auto flex max-w-6xl flex-col gap-12 scroll-mt-28 px-6 py-24 lg:flex-row lg:items-center"
     >
       <motion.div
         initial={{ opacity: 0, x: -40 }}

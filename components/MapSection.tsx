@@ -14,7 +14,7 @@ export default function MapSection() {
   return (
     <section
       ref={ref}
-      className="mx-auto max-w-6xl px-6 pb-16 pt-10"
+      className="mx-auto max-w-6xl scroll-mt-28 px-6 pb-16 pt-10"
     >
       <motion.div
         initial={{ opacity: 0, y: 30 }}

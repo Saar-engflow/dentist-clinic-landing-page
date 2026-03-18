@@ -59,7 +59,7 @@ export default function Services() {
     <section
       ref={ref}
       id="services"
-      className="relative mx-auto max-w-6xl px-6 py-24"
+      className="relative mx-auto max-w-6xl scroll-mt-28 px-6 py-24"
     >
       <motion.div
         initial="hidden"

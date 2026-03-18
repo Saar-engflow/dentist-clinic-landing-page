@@ -29,15 +29,6 @@ export default function Navbar() {
     return () => window.removeEventListener("resize", handler);
   }, []);
 
-  const handleAnchorClick = (href: string) => {
-    const id = href.replace("#", "");
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-    setOpen(false);
-  };
-
   return (
     <motion.header
       initial={{ y: -60, opacity: 0 }}
@@ -65,10 +56,6 @@ export default function Navbar() {
             <Link
               key={item.href}
               href={item.href}
-              onClick={(e) => {
-                e.preventDefault();
-                handleAnchorClick(item.href);
-              }}
               className="text-[#f5f0e8]/80 transition hover:text-[#c9a84c]"
             >
               {item.label}
@@ -76,11 +63,8 @@ export default function Navbar() {
           ))}
           <Link
             href="#contact"
-            onClick={(e) => {
-              e.preventDefault();
-              handleAnchorClick("#contact");
-            }}
             className="rounded-full bg-gradient-to-r from-[#c9a84c] to-[#9f832f] px-4 py-2 text-[#0d0d0d] shadow-lg shadow-[#c9a84c]/30 transition hover:scale-[1.03]"
+            scroll
           >
             Book Appointment
           </Link>
@@ -110,10 +94,7 @@ export default function Navbar() {
                   key={item.href}
                   href={item.href}
                   className="py-3 text-[#f5f0e8]/80 transition hover:text-[#c9a84c]"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleAnchorClick(item.href);
-                  }}
+                  onClick={() => setOpen(false)}
                 >
                   {item.label}
                 </Link>
@@ -121,10 +102,8 @@ export default function Navbar() {
               <Link
                 href="#contact"
                 className="mt-3 rounded-full bg-gradient-to-r from-[#c9a84c] to-[#9f832f] px-4 py-3 text-center text-[#0d0d0d] font-semibold"
-                onClick={(e) => {
-                  e.preventDefault();
-                  handleAnchorClick("#contact");
-                }}
+                onClick={() => setOpen(false)}
+                scroll
               >
                 Book Appointment
               </Link>

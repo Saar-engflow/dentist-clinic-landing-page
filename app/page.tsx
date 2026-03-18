@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <div className="relative bg-[#0d0d0d] text-[#f5f0e8]">
       <Navbar />
-      <main className="overflow-hidden">
+      <main className="overflow-x-hidden">
         <Hero />
         <Services />
         <About />

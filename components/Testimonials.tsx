@@ -72,7 +72,7 @@ export default function Testimonials() {
     <section
       ref={sectionRef}
       id="testimonials"
-      className="mx-auto max-w-6xl px-6 py-24"
+      className="mx-auto max-w-6xl scroll-mt-28 px-6 py-24"
     >
       <motion.div
         initial={{ opacity: 0, y: 30 }}
